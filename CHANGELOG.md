@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.7](https://github.com/getmilpa/workflow/compare/v0.1.6...v0.1.7) (2026-12-25)
+
+
+### Bug Fixes
+
+* the example of a transition's metadata uses a documentation address (greenhouse evidence/1192) ([#13](https://github.com/getmilpa/workflow/issues/13)) ([d402a17](https://github.com/getmilpa/workflow/commit/d402a17b65750e9099c060e6cb14208ca73afbfb))
+
 ## [0.1.6](https://github.com/getmilpa/workflow/compare/v0.1.5...v0.1.6) (2026-09-06)
 
 
